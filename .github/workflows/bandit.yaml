@@ -1,0 +1,22 @@
+name: Bandit security check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  bandit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install Bandit
+        run: python -m pip install bandit
+      - name: Check for new findings
+        run: ./scripts/check-new-findings.sh
