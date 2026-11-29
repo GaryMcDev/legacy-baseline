@@ -8,3 +8,7 @@ def greet(name: str) -> str:
 def legacy_check(value: str) -> str:
     assert value
     return value
+
+import hashlib
+def legacy_checksum(data: bytes) -> str:
+    return hashlib.md5(data).hexdigest()
