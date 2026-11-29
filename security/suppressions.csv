@@ -1,0 +1,2 @@
+finding_id,file,owner,rationale,created,expires,status
+B101,app/example.py,Jacob Bullock,Documented legacy finding for baseline exercise,2026-11-29,2026-12-04,accepted
